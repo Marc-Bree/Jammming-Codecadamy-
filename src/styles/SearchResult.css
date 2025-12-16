@@ -1,0 +1,11 @@
+.SearchResults {
+  background-color: #181818;
+  border-radius: 8px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.SearchResults h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}

@@ -1,0 +1,41 @@
+.Track {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.Track:last-child {
+  border-bottom: none;
+}
+
+.Track-information h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.Track-information p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #20D761;
+}
+
+.Track-action {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background-color: white;
+  color: #000;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Track-action:hover {
+  background-color: #20D761;
+}

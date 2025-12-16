@@ -1,0 +1,46 @@
+.Playlist {
+  background-color: #181818;
+  border-radius: 8px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.Playlist-header {
+  margin: 0 0 12px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.PlayListName {
+  font-weight: bold;
+  color: white;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid transparent;
+  font-size: 18px;
+  padding: 0;
+  outline: none;
+  flex: 1;
+}
+
+.PlayListName::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.PlayListSave {
+  margin-left: auto;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  background-color: #20D761;
+  border: transparent;
+  color: #000;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.PlayListSave:hover {
+  background-color: #1ed760;
+}

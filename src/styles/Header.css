@@ -1,0 +1,26 @@
+.header {
+  width: 100%;
+  height: 120px;
+  background: #20D761;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.headerContent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.headerIcon {
+  width: 240px;
+  height: 240px;
+}
+
+.headerIcon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
