@@ -1,8 +1,14 @@
 import '../styles/PlayList.css';
 import TrackList from './TrackList';
 
-export default function Playlist({ name, tracks, onRemove, playlistName, onNameChange }) {
+export default function Playlist({ name, tracks, onRemove, playlistName, onNameChange, onSave }) {
   const hasTracks = tracks && tracks.length > 0;
+
+  const handleSave = () => {
+    if (hasTracks && onSave) {
+      onSave();
+    }
+  };
 
   return (
     <div className="Playlist">
@@ -14,7 +20,9 @@ export default function Playlist({ name, tracks, onRemove, playlistName, onNameC
           placeholder={name}
         />
         {hasTracks && (
-          <button className="PlayListSave">Save to Spotify</button>
+          <button className="PlayListSave" onClick={handleSave}>
+              Save to Spotify
+            </button>
         )}
       </h2>
       <TrackList
