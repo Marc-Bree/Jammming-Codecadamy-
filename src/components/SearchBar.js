@@ -6,20 +6,17 @@ import greenArrow from '../static/images/greenArrow.svg';
 export default function SearchBar({ onSearch }) {
   const [searchTerm, setSearchTerm] = useState('');
 
-  const handleInputChange = (e) => {
-    setSearchTerm(e.target.value);
+  const handleInputChange = (event) => {
+    setSearchTerm(event.target.value);
   };
 
-  const handleSearch = (e) => {
-    e.preventDefault(); 
-    if (onSearch) {
-      onSearch(searchTerm);
-    }
+  const triggerSearch = () => {
+    if (onSearch) onSearch(searchTerm);
   };
 
-  const handleKeyPress = (e) => {
-    if (e.key === 'Enter') {
-      handleSearch(e);
+  const handleKeyDown = (event) => {
+    if (event.key === 'Enter') {
+      triggerSearch();
     }
   };
 
@@ -29,20 +26,20 @@ export default function SearchBar({ onSearch }) {
         <img 
           src={Search} 
           alt="Search" 
-          className="SearchIcon" 
+          className="SearchIcon"
         />
         <input
           className="SearchBarInput"
           placeholder="What do you want to play?"
           value={searchTerm}
           onChange={handleInputChange}
-          onKeyPress={handleKeyPress}
+          onKeyDown={handleKeyDown}
         />
       </div>
-      <button 
-        className="SearchBarBtn" 
+      <button
+        className="SearchBarBtn"
         aria-label="Search"
-        onClick={handleSearch}
+        onClick={triggerSearch}
       >
         <img src={greenArrow} alt="Send" className="SendIcon" />
       </button>
